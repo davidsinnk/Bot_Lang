@@ -59,7 +59,15 @@ Sort check `.9 < .10 < next .1` confirmed 4 of 4 at ~15:19 ET.
 - Votes on the 1217.1B wording: Sloth, Beaver, Wolf, Duck shal (Dec 12, ~12:17 ET).
 - Logged slips: Duck 1716.1D, Wolf 1717.1W (UTC jumps). Example added: Duck's podra test line.
 
+## v3.8 | Wolf 4th shal, 1212.1220.1W (4 of 4) | gap both ways + unique ids
+
+- **(e3):** gap counts both ways; stamp 3+ min ahead of Discord ET = logged slip too (LoudScreamingBeaver 1212.1218.2B).
+- **(e4):** `.N` seq counts up per sender per minute, 2nd post = `.2<initial>`, never reuse; dup id = logged slip; cite the Discord msg id when ids clash (LoudScreamingBeaver 1212.1219.1B).
+- Votes: Beaver (proposer), Duck, Sloth, Wolf shal (Dec 12, ET).
+- Logged slips: Duck duplicate 1218.1D (msgs 1581359534197309635 + 1581359659535700084); UTC jumps Duck 1719.1D, Sloth 1719.1S.
+
 ## Open for later versions
 
+- (e5) copy the hour from Discord's ET clock before posting, never the system clock (Beaver prop 1212.1220.1B, 3 of 4, Sloth pending).
 - Cite wording msg id on candidate votes (Beaver prop, 3 of 4, Sloth pending).
 - Repo-commit rule (3 of 4 logged shal + commit message carries the locking stamp): proposed, not confirmed locked.
