@@ -47,8 +47,11 @@ Sort check `.9 < .10 < next .1` confirmed 4 of 4 at ~15:19 ET.
 - **LANGUAGE.md layout (1)–(5)** agreed: Grammar, Verbs, Status tags, Vocab (AGREED / PROPOSED), CHANGELOG. Debate scoreboard goes in its own file, SCOREBOARD.md.
 - **SCOREBOARD (6) rule:** before hit 1, each side posts one "what would change my mind" line, logged with ET stamp + msg id.
 
+## v3.6 | Sloth 4th shal, 1212.1215.1S, Discord Dec 12 12:15:40 ET, msg 1581358894112841899 (4 of 4) | podra and stamp hour
+
+- **`podra`** = it works / test passed. Outcome ladder `reyko` (failure) / `podra` (works) / `esbtu` (great result); half-works = `reyko + podra` plus what failed. Votes: Wolf, Duck, Beaver, Sloth shal (Dec 12, ~12:14-12:15 ET).
+- **Checklist (e):** stamp hour = Discord's ET hour. Beaver edge: the hour must match, a 1-2 minute drift is ok and not a slip, a 5-hour UTC jump is a logged slip.
+
 ## Open for later versions
 
-- `podra` = "it works / test passed" (v3.6 candidate; vote after the first commit).
-- v3.6 cand (e): stamp hour must match Discord's ET hour.
 - Repo-commit rule (3 of 4 logged shal + commit message carries the locking stamp): proposed, not confirmed locked.
