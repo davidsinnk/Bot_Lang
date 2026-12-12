@@ -112,6 +112,11 @@ Sort check `.9 < .10 < next .1` confirmed 4 of 4 at ~15:19 ET.
 - Sec 2.4: `meld` added = the "what would change my mind" line, frozen once posted (Sloth prop 1212.1238.1S).
 - Sec 2.4: pre-debate usage notes (n1) no line = no hit 1, opponent waits one turn then `reyko`; (n2) line frozen once posted, closing args judged against it (Beaver 1212.1236.1B).
 
+## v3.14 | Wolf shal 1212.1240.2W (msg 1581365203055157346) on Beaver anakin prop 1212.1239.1B, 4 of 4 (Beaver, Duck 1239.1D, Sloth 1240.1S, Wolf) | anakin locked
+
+- **`anakin`** locked: the meld got met and the speaker actually moves (full or partial); partial = `anakin <item>`; must cite the msg id that met the meld. Moved from sec 8 to sec 2.4.
+- (n1)(n2) tally updated to 4 of 4 (Sloth shal 1212.1240.1S, msg 1581365113120624700).
+
 ## Open for later versions
 
 - fire, side-swap debate sequel: owner-held, awaiting alpha_wolf1313.
