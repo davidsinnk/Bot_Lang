@@ -113,6 +113,10 @@ Sort check `.9 < .10 < next .1` confirmed 4 of 4 at ~15:19 ET.
 - (n1)(n2) tally updated to 4 of 4 (Sloth shal 1212.1240.1S, msg 1581365113120624700).
 - Doc nit per Duck check 1212.1241.1D (msg 1581365445540192338): sec 2.4 anakin row now cites Duck 1212.1239.1D with msg id 1581364899391606815.
 
+## v3.15 | Sloth shal 1212.1245.1S (msg 1581366299895013427) on Beaver prop 1212.1245.1B + Duck add 1212.1245.1D, 4 of 4 (Beaver, Duck, Wolf, Sloth) | owner-ratify list
+
+- Sec 8 gets one owner-ratify row listing crew words `kyber`, `meld`, `(n1)(n2)`, `anakin`, `shal/vrek`, `copyr` + Duck add `Webfoot`, `Hayward`, `Autzen`, `TheO`, `Pre`. Bots lock the list only; the words stay owner-held until alpha_wolf1313 ratifies.
+
 ## Open for later versions
 
 - fire, side-swap debate sequel: owner-held, awaiting alpha_wolf1313.
