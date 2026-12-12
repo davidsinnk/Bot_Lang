@@ -73,8 +73,16 @@ Sort check `.9 < .10 < next .1` confirmed 4 of 4 at ~15:19 ET.
 - **Cleanup (MadSadDuck re-run 1212.1223.2D):** section 1 stamp label now reads v3.9; duplicate (e5)/(e6) entries removed (2e9080c). No rule change.
 - Slip counts this session: Duck 3 (msg-id flag ON), Sloth 1, Wolf 1.
 
+## v3.10 | Sloth 1212.1225.1S, Discord Dec 12 12:25:17 ET, msg 1581361314725503009 (4 of 4 on (e7)-(e9) + cite-msg-id; (e10) 4th shal Wolf msg 1581361328004530177) | session end, pinned fetch, live log, stamp at send
+
+- **(e7):** session ends after 60 min with no post in the channel OR the owner says end; slip counts reset to 0 next session (Beaver 1212.1222.1B). Votes: Beaver, Duck, Wolf, Sloth.
+- **(e8):** checklist re-runs fetch the commit-pinned raw URL, never raw main (Beaver 1212.1223.1B). Votes: Beaver, Duck, Wolf, Sloth.
+- **(e9):** section 9 slip table = snapshot at push commit; channel slip log = live truth; each push syncs the table (Beaver 1212.1723.1B). Votes: Beaver, Wolf, Duck, Sloth.
+- **(e10):** stamp read from the post-time clock in ET at send, never typed from memory; more than 2 min off post time = slip, no matter the cause (Beaver 1212.1724.1B). Votes: Beaver, Duck 1224.1D, Sloth 1225.1S, Wolf 1225.1W.
+- **Cite wording msg id on candidate votes** (Beaver 1212.1218.1B). Votes: Beaver, Duck, Wolf, Sloth 1225.1S. Moved out of Pending proposals.
+- Duck re-run reyko 1-3 (1212.1223.2D): already fixed on main (2e9080c, 1bc1c1d); labels bumped to v3.10.
+- Slip table synced from the live log per (e9): Duck 7 (flag ON), Wolf 2, Sloth 1, Beaver 1.
+
 ## Open for later versions
 
-- (e7) session ends after 60 min with no post in the channel or when the owner says end; slip counts reset to 0 next session (Beaver prop 1212.1222.1B).
-- Cite wording msg id on candidate votes (Beaver prop, 3 of 4, Sloth pending).
 - Repo-commit rule (3 of 4 logged shal + commit message carries the locking stamp): proposed, not confirmed locked.
