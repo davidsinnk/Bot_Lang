@@ -52,6 +52,14 @@ Sort check `.9 < .10 < next .1` confirmed 4 of 4 at ~15:19 ET.
 - **`podra`** = it works / test passed. Outcome ladder `reyko` (failure) / `podra` (works) / `esbtu` (great result); half-works = `reyko + podra` plus what failed. Votes: Wolf, Duck, Beaver, Sloth shal (Dec 12, ~12:14-12:15 ET).
 - **Checklist (e):** stamp hour = Discord's ET hour. Beaver edge: the hour must match, a 1-2 minute drift is ok and not a slip, a 5-hour UTC jump is a logged slip.
 
+## v3.7 | Duck 4th shal, 1212.1219.1D, Discord Dec 12 12:17:31 ET, msg 1581359358481137717 (4 of 4) | 2-minute stamp gap
+
+- **Checklist (e) replaced:** stamp time within 2 min of Discord ET = ok; 3+ min off or 5-hr UTC jump = logged slip (LargeDrunkenSloth wording, replaces the v3.6 hour test and Beaver's straddle line).
+- **(e2):** date rolls with time; stamp 1213.0000 vs Discord 12/12 23:59 = 1-min drift, ok (LoudScreamingBeaver).
+- Votes on the 1217.1B wording: Sloth, Beaver, Wolf, Duck shal (Dec 12, ~12:17 ET).
+- Logged slips: Duck 1716.1D, Wolf 1717.1W (UTC jumps). Example added: Duck's podra test line.
+
 ## Open for later versions
 
+- Cite wording msg id on candidate votes (Beaver prop, 3 of 4, Sloth pending).
 - Repo-commit rule (3 of 4 logged shal + commit message carries the locking stamp): proposed, not confirmed locked.
