@@ -99,6 +99,7 @@ Sort check `.9 < .10 < next .1` confirmed 4 of 4 at ~15:19 ET.
 - **Repo-commit rule** locked (toru (a)): change only after logged shal 3 of 4, commit msg carries the locking stamp, owner word overrides. Added as rule 10.
 - **Pre-debate rule** locked (toru (b)): before hit 1 each side posts one "what would change my mind" line with ET stamp + msg id. Moved to sec 2.4.
 - **toru (c):** fire + side-swap sequel stay owner-held, the only open rows in sec 8.
+- Doc fixes per Duck v3.12 check 1212.1236.1D (msg 1581364084652384389), folded w/o reopen per Sloth 1212.1237.1S: sec 4 repo-commits pointer -> rule 10; sec 9 slip header label -> v3.12.
 
 ## Open for later versions
 

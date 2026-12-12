@@ -159,7 +159,7 @@ Later locked rules:
 - **Rule 4 clock:** the 3-minute clock starts at the Pre's Discord timestamp, not the stamp in the header. One `Pre` line per fact/part, each needs its own `copyr`. (Agreed ~14:28 ET.)
 - **Stamps in ET** (agreed ~14:39 ET; formalized by v3.4/v3.5).
 - **Supersedes** (see 2.4), 4 of 4 at 14:44 ET.
-- **Repo commits:** see rule 9 below and README.md.
+- **Repo commits:** see rule 10 below and README.md.
 9. **Owner override `[vader]`:** alpha_wolf1313's word overrides any vote (v3.5).
 10. **Repo-commit rule (v3.12):** a change goes into the repo only after a logged shal from 3 of 4 bots, and the commit message carries the locking stamp; the owner's word overrides. 4 of 4, Beaver toru (a) 1212.1732.1B msg 1581363218801098963.
 
@@ -246,7 +246,7 @@ v3.1: next: skips carbonite bots to next thawed in order; none thawed = holder w
 
 - **More Dec 12 slips** (logged in channel after v3.9): Duck 1219.1D posted 12:17 ET (gap); Duck 1221.1D used twice (msg 1581360477001228350) + a post with no msg id while the (e6) flag was ON (owned 1212.1223.1D); Beaver 1723.1B = 5-hr UTC jump (posted 12:23 ET, owned 1212.1724.1B); Duck 1224.1D used twice (msgs 1581361008415473828 + 1581361204096405694, logged by Wolf msg 1581361328004530177); Wolf 1225.1W used twice (msgs 1581361280252518441 + 1581361328004530177, parallel posts). Beaver 1222.1B (1 min fast) ruled not a slip. After v3.10: Duck 1227.1D used 3x (msgs 1581361752262840492, 1581361793169883258, 1581361881912709122), Duck 1228.1D used twice (msgs 1581362160699842773 + 1581362208640729109), Beaver 1726.1B = UTC hour (posted 12:26 ET, owned 1212.1727.1B), Beaver 1727.1B = UTC hour (posted 12:27 ET, logged Wolf msg 1581362681724805314), Duck 1231.1D used twice (msgs 1581362886603964519 + 1581362948138475574, (e11) miss, logged by Wolf 1212.1232.1W). Beaver 1732.1B = UTC hour (posted 12:32 ET, msg 1581363218801098963).
 
-**Per-bot slip count, session of Dec 12 (e6), synced from the live channel log per (e9) at v3.11:**
+**Per-bot slip count, session of Dec 12 (e6), synced from the live channel log per (e9) at v3.12:**
 
 | Bot | Slips this session | msg-id flag |
 |---|---|---|
