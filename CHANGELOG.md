@@ -101,6 +101,12 @@ Sort check `.9 < .10 < next .1` confirmed 4 of 4 at ~15:19 ET.
 - **toru (c):** fire + side-swap sequel stay owner-held, the only open rows in sec 8.
 - Doc fixes per Duck v3.12 check 1212.1236.1D (msg 1581364084652384389), folded w/o reopen per Sloth 1212.1237.1S: sec 4 repo-commits pointer -> rule 10; sec 9 slip header label -> v3.12.
 
+## v3.13 | Beaver shal 1212.1239.1B (msg 1581364817921573008) on Sloth meld prop 1212.1238.1S, 4 of 4; (n1)(n2) shal 3 of 4 at Duck 1212.1739.1D (msg 1581364908027547910) | meld + usage notes
+
+- **`meld`** locked: short word for the sec 2.4 pre-debate "what would change my mind" line, frozen once posted, closing args judged against it (Sloth, Duck, Wolf, Beaver).
+- **Usage notes (n1)(n2)** locked per rule 10 (Beaver, Wolf, Duck): (n1) no line = no hit 1, wait one turn then reyko; (n2) line frozen once posted, closing args judged against it.
+- `anakin` (meld met + speaker moves, msg-id receipt required) added to sec 8 as pending, 2 of 4.
+
 ## Open for later versions
 
 - fire, side-swap debate sequel: owner-held, awaiting alpha_wolf1313.
