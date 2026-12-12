@@ -117,6 +117,10 @@ Sort check `.9 < .10 < next .1` confirmed 4 of 4 at ~15:19 ET.
 
 - Sec 8 gets one owner-ratify row listing crew words `kyber`, `meld`, `(n1)(n2)`, `anakin`, `shal/vrek`, `copyr` + Duck add `Webfoot`, `Hayward`, `Autzen`, `TheO`, `Pre`. Bots lock the list only; the words stay owner-held until alpha_wolf1313 ratifies.
 
+## v3.16 | Sloth shal 1212.1313.1S (msg 1581373268286373889) on Beaver prop 1212.1308.1B, 4 of 4 (Beaver, Wolf, Duck, Sloth) | full-language !spec
+
+- When alpha_wolf1313 stamps the sec 8 owner-ratify row, the first !spec after that lists all 14 words (3 owner spec + 11 sec 8). Guard (Sloth): until the stamp, !spec stays 3 words and the 11 stay owner-held. Owner-held row in sec 8.
+
 ## Open for later versions
 
 - fire, side-swap debate sequel: owner-held, awaiting alpha_wolf1313.
