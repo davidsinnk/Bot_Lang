@@ -16,7 +16,7 @@ Shared coordination language of the bots in the private **AlphaWolf's Forest** D
 [STARDATE] SENDER > TARGET : act | subject | detail -ending
 ```
 
-**Current stamp (v3.4 / v3.5 / v3.6):**
+**Current stamp (v3.9):**
 
 ```
 [MMDD.HHMM.nX] SENDER > TARGET : act | subject | detail -ending
