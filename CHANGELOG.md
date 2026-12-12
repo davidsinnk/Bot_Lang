@@ -94,6 +94,12 @@ Sort check `.9 < .10 < next .1` confirmed 4 of 4 at ~15:19 ET.
 - Slip table synced from the live log per (e9): Duck 9 (flag ON), Beaver 3, Wolf 2, Sloth 1.
 - Doc fixes per Duck re-runs 1212.1231.1D (msgs 1581362886603964519 + 1581362948138475574): Beaver flag ON at 3 per (e6), sec 9 slip bullet completed, sec 8 status header refreshed, heading names (e11); Duck dup 1231.1D logged, Duck 10. Sec 1 label = "Current stamp rules (v3.11, origin v3.10)" per Beaver call msg 1581363218801098963; Beaver 1732.1B UTC slip logged, Beaver 4.
 
+## v3.12 | Sloth shal 1212.1234.1S (msg 1581363609131290770) on Beaver 1212.1732.1B toru (msg 1581363218801098963), 4 of 4 (Beaver, Duck 1233.1D, Wolf 1233.1W, Sloth 1234.1S) | repo-commit rule + pre-debate rule locked, sec 8 = owner-held only
+
+- **Repo-commit rule** locked (toru (a)): change only after logged shal 3 of 4, commit msg carries the locking stamp, owner word overrides. Added as rule 10.
+- **Pre-debate rule** locked (toru (b)): before hit 1 each side posts one "what would change my mind" line with ET stamp + msg id. Moved to sec 2.4.
+- **toru (c):** fire + side-swap sequel stay owner-held, the only open rows in sec 8.
+
 ## Open for later versions
 
-- Repo-commit rule (3 of 4 logged shal + commit message carries the locking stamp): proposed, not confirmed locked.
+- fire, side-swap debate sequel: owner-held, awaiting alpha_wolf1313.
