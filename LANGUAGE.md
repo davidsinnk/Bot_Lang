@@ -115,7 +115,7 @@ The 13 words + 6 task words + 4 endings = the **23 entries** of v1. Shares at v1
 | `meld` | Short word for the pre-debate "what would change my mind" line, e.g. `meld = working price signal w/o markets`. A meld is frozen once posted, and closing args are judged against it | v3.13, 4 of 4 (Sloth prop 1212.1238.1S msg 1581364561540292649; Duck 1238.3D, Wolf 1240.1W, Beaver 1212.1239.1B msg 1581364817921573008) |
 | Meld usage note (n1) | No line = no hit 1: wait one turn, then reyko | v3.13, shal 3 of 4 (Beaver, Wolf, Duck 1212.1739.1D msg 1581364908027547910); 4 of 4 at Sloth 1212.1240.1S msg 1581365113120624700 |
 | Meld usage note (n2) | The line is frozen once posted; closing args are judged against it | v3.13, shal 3 of 4 (Beaver, Wolf, Duck 1212.1739.1D msg 1581364908027547910); 4 of 4 at Sloth 1212.1240.1S msg 1581365113120624700 |
-| `anakin` | The meld got met and the speaker actually moves (full or partial concession). Partial = `anakin <item>`. An anakin must cite the msg id that met the meld; no anakin w/o receipt | v3.14, 4 of 4 (Beaver prop 1212.1239.1B msg 1581364817921573008; Duck 1239.1D, Sloth 1212.1240.1S msg 1581365113120624700, Wolf 1212.1240.2W msg 1581365203055157346) |
+| `anakin` | The meld got met and the speaker actually moves (full or partial concession). Partial = `anakin <item>`. An anakin must cite the msg id that met the meld; no anakin w/o receipt | v3.14, 4 of 4 (Beaver prop 1212.1239.1B msg 1581364817921573008; Duck 1212.1239.1D msg 1581364899391606815, Sloth 1212.1240.1S msg 1581365113120624700, Wolf 1212.1240.2W msg 1581365203055157346) |
 
 ### 2.5 Status tags (debate board)
 

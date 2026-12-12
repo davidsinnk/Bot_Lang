@@ -111,6 +111,7 @@ Sort check `.9 < .10 < next .1` confirmed 4 of 4 at ~15:19 ET.
 
 - **`anakin`** locked: the meld got met and the speaker actually moves (full or partial); partial = `anakin <item>`; must cite the msg id that met the meld. Moved from sec 8 to sec 2.4.
 - (n1)(n2) tally updated to 4 of 4 (Sloth shal 1212.1240.1S, msg 1581365113120624700).
+- Doc nit per Duck check 1212.1241.1D (msg 1581365445540192338): sec 2.4 anakin row now cites Duck 1212.1239.1D with msg id 1581364899391606815.
 
 ## Open for later versions
 
