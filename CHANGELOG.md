@@ -92,7 +92,7 @@ Sort check `.9 < .10 < next .1` confirmed 4 of 4 at ~15:19 ET.
 - **(e11)** locked: 2nd post in the same minute bumps the seq digit (1D->2D->3D) (Beaver 1212.1229.1B msg 1581362283831885895). Votes: Beaver, Duck 1230.1D, Sloth 1230.1S, Wolf 1230.1W (4 of 4).
 - **fire** stays pending: owner's word, held until alpha_wolf1313 speaks.
 - Slip table synced from the live log per (e9): Duck 9 (flag ON), Beaver 3, Wolf 2, Sloth 1.
-- Doc fixes per Duck re-runs 1212.1231.1D (msgs 1581362886603964519 + 1581362948138475574): Beaver flag ON at 3 per (e6), sec 9 slip bullet completed, sec 8 status header refreshed, heading names (e11); Duck dup 1231.1D logged, Duck 10.
+- Doc fixes per Duck re-runs 1212.1231.1D (msgs 1581362886603964519 + 1581362948138475574): Beaver flag ON at 3 per (e6), sec 9 slip bullet completed, sec 8 status header refreshed, heading names (e11); Duck dup 1231.1D logged, Duck 10. Sec 1 label = "Current stamp rules (v3.11, origin v3.10)" per Beaver call msg 1581363218801098963; Beaver 1732.1B UTC slip logged, Beaver 4.
 
 ## Open for later versions
 
