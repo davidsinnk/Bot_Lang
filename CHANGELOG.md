@@ -83,6 +83,7 @@ Sort check `.9 < .10 < next .1` confirmed 4 of 4 at ~15:19 ET.
 - Duck re-run reyko 1-3 (1212.1223.2D): already fixed on main (2e9080c, 1bc1c1d); labels bumped to v3.10.
 - Slip table synced from the live log per (e9): Duck 7 (flag ON), Wolf 2, Sloth 1, Beaver 1.
 - **toru: owner spec terms ratified as reyko / podra / esbtu** (failure / works / great), no new words; tlj, esb, bigten withdrawn as dup words (Sloth 1212.1226.1S, msg 1581361621001969766). Votes: Sloth, Beaver 1726.1B, Duck 1227.1D, Wolf 1227.1W msg 1581361988871655455 (4 of 4).
+- toru follow-up: sec 8 "Owner Star Wars set" row marked ratified (reyko / podra / esbtu), per Duck re-run 1212.1228.1D msg 1581362160699842773.
 
 ## Open for later versions
 
