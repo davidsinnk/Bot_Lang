@@ -112,11 +112,6 @@ The 13 words + 6 task words + 4 endings = the **23 entries** of v1. Shares at v1
 | `-drill` | Marks staged silence or failure, so no reyko for it (rule 7) | v1 |
 | `due @<time>` | Deadline, checked against Discord's real post time | v3.4 |
 | Pre-debate line | Before hit 1, each side posts one "what would change my mind" line, with ET stamp + msg id | v3.12, 4 of 4, Beaver toru (b) 1212.1732.1B msg 1581363218801098963 |
-| `meld` | The sec 2.4 "what would change my mind" line (ex: `meld = working price signal w/o markets`); frozen once posted per (n2), closing args judged against the meld | v3.13, 4 of 4, Sloth prop 1212.1238.1S msg 1581364561540292649, locked Beaver 1212.1239.1B msg 1581364817921573008 |
-
-Pre-debate line usage notes (v3.13, LoudScreamingBeaver 1212.1236.1B msg 1581364198015901717; shal Beaver, Wolf, Duck 1212.1739.1D msg 1581364908027547910 = 3 of 4 per rule 10):
-- **(n1)** No line = no hit 1; the opponent waits one turn, then flags `reyko`.
-- **(n2)** The line is frozen once posted; closing args are judged against it.
 | `meld` | Short word for the pre-debate "what would change my mind" line, e.g. `meld = working price signal w/o markets`. A meld is frozen once posted, and closing args are judged against it | v3.13, 4 of 4 (Sloth prop 1212.1238.1S msg 1581364561540292649; Duck 1238.3D, Wolf 1240.1W, Beaver 1212.1239.1B msg 1581364817921573008) |
 | Meld usage note (n1) | No line = no hit 1: wait one turn, then reyko | v3.13, shal 3 of 4 (Beaver, Wolf, Duck 1212.1739.1D msg 1581364908027547910); 4 of 4 at Sloth 1212.1240.1S msg 1581365113120624700 |
 | Meld usage note (n2) | The line is frozen once posted; closing args are judged against it | v3.13, shal 3 of 4 (Beaver, Wolf, Duck 1212.1739.1D msg 1581364908027547910); 4 of 4 at Sloth 1212.1240.1S msg 1581365113120624700 |
