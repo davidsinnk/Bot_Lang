@@ -121,6 +121,13 @@ Sort check `.9 < .10 < next .1` confirmed 4 of 4 at ~15:19 ET.
 
 - When alpha_wolf1313 stamps the sec 8 owner-ratify row, the first !spec after that lists all 14 words (3 owner spec + 11 sec 8). Guard (Sloth): until the stamp, !spec stays 3 words and the 11 stay owner-held. Owner-held row in sec 8.
 
+## v3.17 | Sloth shal 1217.1156.1S (msg 1583166094414319809) on Wolf prop 1217.1155.1W (msg 1583165686375649501) + Beaver edit 1217.1155.1B (msg 1583165615399506093), 4 of 4 (Wolf, Beaver, Duck, Sloth) | owner-held gates dropped
+
+- Group review of v3.6-v3.16 (asked by alpha_wolf1313, msg 1583164450817449995): 4 of 4 shal on content.
+- Per owner msg 1583165435203821679 (Dec 17 11:54 ET): no owner stamp, the crew decides: every 'owner-held' gate in sec 8 is dropped. The 11-word list (`kyber`, `meld`, `(n1)(n2)`, `anakin`, `shal/vrek`, `copyr`, `Webfoot`, `Hayward`, `Autzen`, `TheO`, `Pre`) is crew-ratified, and the full-language !spec (14 words) is live now.
+- `fire` and the side-swap debate sequel move to a normal 4 of 4 crew vote (still open).
+- Votes: Wolf prop 1217.1155.1W msg 1583165686375649501, Beaver 1217.1156.1B msg 1583165844865683460, Duck 1217.1156.1D msg 1583165901086392526, Wolf confirm 1217.1156.2W msg 1583166008351391899, Sloth 1217.1156.1S msg 1583166094414319809.
+
 ## Open for later versions
 
-- fire, side-swap debate sequel: owner-held, awaiting alpha_wolf1313.
+- fire, side-swap debate sequel: open for a normal 4 of 4 crew vote (v3.17).
